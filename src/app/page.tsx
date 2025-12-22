@@ -2,7 +2,6 @@ import { Cover } from "@/components/sections/Cover";
 import { TheObservation } from "@/components/sections/TheObservation";
 import { TheInvisibleProblem } from "@/components/sections/TheInvisibleProblem";
 import { ThePostulate } from "@/components/sections/ThePostulate";
-import { TheName } from "@/components/sections/TheName";
 import { Philosophy } from "@/components/sections/Philosophy";
 import { HumanDimension } from "@/components/sections/HumanDimension";
 import { IntergenerationalResponsibility } from "@/components/sections/IntergenerationalResponsibility";
@@ -23,9 +22,6 @@ export default function Home() {
       </div>
       <div className="h-screen snap-start">
         <ThePostulate />
-      </div>
-      <div className="h-screen snap-start">
-        <TheName />
       </div>
       <div className="h-screen snap-start">
         <Philosophy />

@@ -8,7 +8,7 @@ export function Positioning() {
     <SectionContainer>
       <div className="flex flex-col items-start justify-center max-w-4xl space-y-12">
         <FadeIn>
-          <h2 className="text-4xl md:text-6xl font-bold text-white mb-8">
+          <h2 className="text-4xl md:text-6xl font-bold text-white mb-8" style={{ fontFamily: "var(--font-playfair), serif" }}>
             Not a Platform. <br />
             <span className="text-sinntrag-red">A Responsibility.</span>
           </h2>
@@ -16,22 +16,22 @@ export function Positioning() {
 
         <div className="space-y-4 text-xl md:text-3xl text-neutral-400 font-light">
           <FadeIn delay={0.4}>
-            <p>Sinntrag is not a marketplace.</p>
+            <p>Sinntrag is <span className="text-sinntrag-red">not</span> a marketplace.</p>
           </FadeIn>
 
           <FadeIn delay={0.6}>
-            <p>It is not a charity.</p>
+            <p>It is <span className="text-sinntrag-red">not</span> a charity.</p>
           </FadeIn>
 
           <FadeIn delay={0.8}>
-            <p>It is not a slogan.</p>
+            <p>It is <span className="text-sinntrag-red">not</span> a slogan.</p>
           </FadeIn>
         </div>
 
         <div className="pt-12">
           <FadeIn delay={1.5} duration={1.5}>
-            <p className="text-3xl md:text-5xl font-serif italic text-white leading-tight">
-              Sinntrag is an ethical infrastructure for meaning.
+            <p className="text-3xl md:text-5xl italic text-white leading-tight" style={{ fontFamily: "var(--font-playfair), serif" }}>
+              Sinntrag is an <span className="text-sinntrag-red">ethical infrastructure</span> for <span className="text-sinntrag-red">meaning</span>.
             </p>
           </FadeIn>
         </div>

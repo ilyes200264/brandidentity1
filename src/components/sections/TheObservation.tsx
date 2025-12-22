@@ -8,7 +8,7 @@ export function TheObservation() {
     <SectionContainer>
       <div className="space-y-16 max-w-3xl">
         <FadeIn>
-          <h2 className="text-4xl md:text-5xl font-semibold tracking-wide text-white mb-12">
+          <h2 className="text-4xl md:text-5xl font-semibold tracking-wide text-white mb-12" style={{ fontFamily: "var(--font-playfair), serif" }}>
             The World Is Full of Words
           </h2>
         </FadeIn>
@@ -18,7 +18,7 @@ export function TheObservation() {
             <p>The world does not lack words.</p>
           </FadeIn>
           <FadeIn delay={0.4}>
-            <p className="text-white">It lacks shared meaning.</p>
+            <p className="text-white">It lacks <span className="text-sinntrag-red">shared meaning</span>.</p>
           </FadeIn>
           <div className="h-4" /> {/* Breathing space */}
           <FadeIn delay={0.8}>

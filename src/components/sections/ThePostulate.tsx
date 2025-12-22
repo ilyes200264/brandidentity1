@@ -8,7 +8,7 @@ export function ThePostulate() {
     <SectionContainer>
       <div className="flex flex-col items-center justify-center text-center space-y-12 max-w-5xl">
         <FadeIn>
-          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-widest uppercase mb-12">
+          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-widest uppercase mb-12" style={{ fontFamily: "var(--font-playfair), serif" }}>
             Translation Is Not About Words
           </h2>
         </FadeIn>
@@ -27,7 +27,7 @@ export function ThePostulate() {
           <FadeIn delay={0.8} duration={1}>
             <p className="text-white">
               It is about{" "}
-              <span className="font-semibold">carrying meaning</span> from one
+              <span className="font-semibold text-sinntrag-red">carrying meaning</span> from one
               human to another.
             </p>
           </FadeIn>

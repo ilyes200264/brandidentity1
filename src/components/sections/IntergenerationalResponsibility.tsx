@@ -11,14 +11,14 @@ export function IntergenerationalResponsibility() {
           <h2 className="text-sm md:text-base font-bold tracking-[0.3em] uppercase text-sinntrag-red mb-4">
             Intergenerational Responsibility
           </h2>
-          <h3 className="text-4xl md:text-6xl font-bold text-white">
-            Carrying Meaning Forward
+          <h3 className="text-4xl md:text-6xl font-bold text-white" style={{ fontFamily: "var(--font-playfair), serif" }}>
+            Carrying <span className="text-sinntrag-red">Meaning</span> Forward
           </h3>
         </FadeIn>
 
         <div className="space-y-8 text-2xl md:text-3xl font-light text-neutral-300">
           <FadeIn delay={0.3}>
-            <p>What we carry today supports those who build tomorrow.</p>
+            <p>What we <span className="text-sinntrag-red">carry</span> today supports those who build tomorrow.</p>
           </FadeIn>
 
           <FadeIn delay={0.6}>

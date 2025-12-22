@@ -16,8 +16,8 @@ export function ImpactModel() {
     <SectionContainer>
       <div className="flex flex-col items-center justify-center space-y-16">
         <FadeIn>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-12">
-            From Understanding to Impact
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-12" style={{ fontFamily: "var(--font-playfair), serif" }}>
+            From <span className="text-sinntrag-red">Understanding</span> to <span className="text-sinntrag-red">Impact</span>
           </h2>
         </FadeIn>
 
@@ -32,8 +32,8 @@ export function ImpactModel() {
 
               {index < steps.length - 1 && (
                 <FadeIn delay={0.3 + index * 0.2} direction="none">
-                  <div className="h-8 w-px bg-sinntrag-red my-2 opacity-50" />
-                  <div className="text-sinntrag-red text-xl">↓</div>
+                  <div className="h-8 w-px bg-sinntrag-red my-2" />
+                  <div className="text-sinntrag-red text-xl font-bold">↓</div>
                 </FadeIn>
               )}
             </div>
