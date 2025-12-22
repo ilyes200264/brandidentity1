@@ -11,17 +11,37 @@ import { Positioning } from "@/components/sections/Positioning";
 
 export default function Home() {
   return (
-    <main className="flex flex-col w-full bg-black text-white selection:bg-sinntrag-red selection:text-white">
-      <Cover />
-      <TheObservation />
-      <TheInvisibleProblem />
-      <ThePostulate />
-      <TheName />
-      <Philosophy />
-      <HumanDimension />
-      <IntergenerationalResponsibility />
-      <ImpactModel />
-      <Positioning />
+    <main className="h-screen overflow-y-scroll snap-y snap-mandatory scroll-smooth flex flex-col w-full bg-black text-white selection:bg-sinntrag-red selection:text-white">
+      <div className="h-screen snap-start">
+        <Cover />
+      </div>
+      <div className="h-screen snap-start">
+        <TheObservation />
+      </div>
+      <div className="h-screen snap-start">
+        <TheInvisibleProblem />
+      </div>
+      <div className="h-screen snap-start">
+        <ThePostulate />
+      </div>
+      <div className="h-screen snap-start">
+        <TheName />
+      </div>
+      <div className="h-screen snap-start">
+        <Philosophy />
+      </div>
+      <div className="h-screen snap-start">
+        <HumanDimension />
+      </div>
+      <div className="h-screen snap-start">
+        <IntergenerationalResponsibility />
+      </div>
+      <div className="h-screen snap-start">
+        <ImpactModel />
+      </div>
+      <div className="h-screen snap-start">
+        <Positioning />
+      </div>
     </main>
   );
 }
