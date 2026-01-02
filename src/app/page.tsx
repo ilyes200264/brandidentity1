@@ -7,10 +7,11 @@ import { HumanDimension } from "@/components/sections/HumanDimension";
 import { IntergenerationalResponsibility } from "@/components/sections/IntergenerationalResponsibility";
 import { ImpactModel } from "@/components/sections/ImpactModel";
 import { Positioning } from "@/components/sections/Positioning";
+import { FinalStatement } from "@/components/sections/FinalStatement";
 
 export default function Home() {
   return (
-    <main className="h-screen overflow-y-scroll snap-y snap-mandatory scroll-smooth flex flex-col w-full bg-black text-white selection:bg-sinntrag-red selection:text-white">
+    <main className="h-screen overflow-y-scroll snap-y snap-mandatory scroll-smooth flex flex-col w-full bg-background text-foreground selection:bg-sinntrag-red selection:text-background">
       <div className="h-screen snap-start">
         <Cover />
       </div>
@@ -37,6 +38,9 @@ export default function Home() {
       </div>
       <div className="h-screen snap-start">
         <Positioning />
+      </div>
+      <div className="h-screen snap-start">
+        <FinalStatement />
       </div>
     </main>
   );

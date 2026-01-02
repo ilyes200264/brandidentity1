@@ -5,19 +5,19 @@ import { FadeIn } from "../ui/FadeIn";
 
 export function ImpactModel() {
   const steps = [
-    "Understanding",
-    "Value creation",
-    "Redistribution",
-    "Education",
-    "Future capacity",
+    "Niyyah (intention)",
+    "Compatibilité",
+    "Validation (mahram)",
+    "Encadrement & pudeur",
+    "Nikah",
   ];
 
   return (
     <SectionContainer>
       <div className="flex flex-col items-center justify-center space-y-16">
         <FadeIn>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-12" style={{ fontFamily: "var(--font-playfair), serif" }}>
-            From <span className="text-sinntrag-red">Understanding</span> to <span className="text-sinntrag-red">Impact</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-12" style={{ fontFamily: "var(--font-display), serif" }}>
+            Le Flux <span className="text-sinntrag-red">(Stack Vertical)</span>
           </h2>
         </FadeIn>
 
@@ -25,7 +25,7 @@ export function ImpactModel() {
           {steps.map((step, index) => (
             <div key={index} className="flex flex-col items-center">
               <FadeIn delay={0.2 + index * 0.2} direction="up">
-                <div className="text-2xl md:text-4xl font-light text-white border border-neutral-800 px-8 py-4 rounded-sm bg-neutral-900/30 min-w-[300px] text-center">
+                <div className="text-2xl md:text-4xl font-light text-foreground border border-border px-8 py-4 rounded-sm bg-card/30 min-w-[300px] text-center">
                   {step}
                 </div>
               </FadeIn>
@@ -39,6 +39,10 @@ export function ImpactModel() {
             </div>
           ))}
         </div>
+
+        <FadeIn delay={1.4} className="pt-6 text-center text-2xl md:text-3xl text-foreground/80 font-light">
+          <p>Pas de raccourcis. Pas de contournement.</p>
+        </FadeIn>
       </div>
     </SectionContainer>
   );
